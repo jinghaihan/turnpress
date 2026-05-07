@@ -70,7 +70,7 @@ export default defineConfig({
 You can also use command-line options to customize behavior:
 
 <p align='center'>
-<img src='./assets/help.png' />
+<img src='./assets/help.png' alt="help" />
 </p>
 
 - **`--file, -f <path>`**: Input file path (auto-detects file type)
