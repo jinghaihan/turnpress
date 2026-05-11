@@ -65,7 +65,7 @@
     "unconfig": "catalog:prod"
   },
   "devDependencies": {
-    "unbuild": "catalog:build",
+    "tsdown": "catalog:build",
     "bumpp": "catalog:dev",
     "pncat": "catalog:dev",
     "simple-git-hooks": "catalog:dev",

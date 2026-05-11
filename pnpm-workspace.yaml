@@ -9,7 +9,7 @@ onlyBuiltDependencies:
   - simple-git-hooks
 catalogs:
   build:
-    unbuild: ^3.6.1
+    tsdown: ^0.22.0
   dev:
     bumpp: ^11.1.0
     pncat: ^0.12.0
