@@ -40,7 +40,7 @@
   ],
   "scripts": {
     "turnpress": "tsx ./src/cli.ts",
-    "build": "unbuild",
+    "build": "tsdown",
     "typecheck": "tsc --noEmit",
     "test": "vitest",
     "lint": "eslint",
