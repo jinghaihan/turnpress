@@ -42,7 +42,6 @@ export async function convertDocxToHtml(options: Options) {
       '--wrap=preserve',
     ],
     {
-      shell: true,
       stdio: 'inherit',
     },
   )
@@ -58,7 +57,6 @@ export async function convertDocxToHtml(options: Options) {
       'markdown+startnum',
     ],
     {
-      shell: true,
       stdio: 'inherit',
     },
   )
